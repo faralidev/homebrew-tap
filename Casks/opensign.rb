@@ -13,8 +13,8 @@
 # equivalent of the one-time Terminal step described on the website.
 
 cask "opensign" do
-  version "1.0.0"
-  sha256 "44721a8156a490a3bb2d4187dc5af05f4ef41c5a4410e88f7783445c0e08c7f1"
+  version "1.1.0"
+  sha256 "e3d4c9227da56391d6ea61359651b8b637ffabf850e8122b407f0b03ae95acfb"
 
   url "https://github.com/faralidev/opensign-site/releases/download/v#{version}/OpenSign-macos.dmg"
   name "OpenSign"
